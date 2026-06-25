@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>צור קשר והעלאת מסמכים — מוניטין משכנתאות</title>
+  <meta name="description" content="השאירו פרטים והעלו את מסמכי המשכנתא שלכם באופן מאובטח. נחזור אליכם עם תמונה ברורה — פגישת ייעוץ ראשונה ללא עלות.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="48" height="48" rx="11" fill="#11243d"/>
+        <path d="M24 9 L39 20 V21 H35 V37 H13 V21 H9 V20 Z" fill="#c19a3e"/>
+        <rect x="21" y="26" width="6" height="11" fill="#11243d"/>
+        <rect x="15" y="23" width="5" height="5" fill="#11243d"/>
+        <rect x="28" y="23" width="5" height="5" fill="#11243d"/>
+      </svg>
+      <span>מוניטין משכנתאות<small>מבית טוב</small></span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">בית</a></li>
+        <li><a href="index.html#services">שירותים</a></li>
+        <li><a href="index.html#process">איך זה עובד</a></li>
+        <li><a href="contact.html" class="cta active">צור קשר</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" style="padding-bottom: 2.5rem;">
+    <div class="container section-head" style="margin-bottom:0;">
+      <span class="eyebrow">דברו איתנו</span>
+      <h1 style="font-size:clamp(1.8rem,4vw,2.6rem);">קביעת ייעוץ והעלאת מסמכים</h1>
+      <p class="section-sub">השאירו פרטים, ואם תרצו — צרפו כבר עכשיו את המסמכים הרלוונטיים. נחזור אליכם בהקדם.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:1rem;">
+    <div class="container">
+      <div class="contact-methods">
+        <a href="tel:+972500000000" class="contact-card">
+          <span class="icon">📞</span>
+          <strong>טלפון</strong>
+          <span dir="ltr">050-000-0000</span>
+        </a>
+        <a href="https://wa.me/972500000000" target="_blank" rel="noopener" class="contact-card">
+          <span class="icon">💬</span>
+          <strong>וואטסאפ</strong>
+          <span>שליחת הודעה מהירה</span>
+        </a>
+        <a href="mailto:info@monitin.co.il" class="contact-card">
+          <span class="icon">✉️</span>
+          <strong>אימייל</strong>
+          <span dir="ltr">info@monitin.co.il</span>
+        </a>
+      </div>
+
+      <form class="form-wrap" id="leadForm" action="https://formspree.io/f/your-form-id" method="POST" enctype="multipart/form-data" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">שם מלא <span class="req">*</span></label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">טלפון <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="050-0000000" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">אימייל</label>
+            <input type="email" id="email" name="email" autocomplete="email" dir="ltr">
+          </div>
+          <div class="form-group">
+            <label for="service">השירות המבוקש</label>
+            <select id="service" name="service">
+              <option value="ייעוץ משכנתא">ייעוץ משכנתא</option>
+              <option value="משכנתא לרכישת דירה">משכנתא לרכישת דירה</option>
+              <option value="מחזור משכנתא">מחזור משכנתא</option>
+              <option value="תכנון תמהיל">תכנון תמהיל</option>
+              <option value="ליווי עסקי / עצמאים">ליווי עסקי / עצמאים</option>
+              <option value="אחר">אחר</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">הודעה</label>
+          <textarea id="message" name="message" placeholder="ספרו לנו בקצרה על המצב והצורך שלכם…"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>העלאת מסמכים <span style="font-weight:400;color:var(--text-muted);">(לא חובה)</span></label>
+          <label class="dropzone" id="dropzone" for="files">
+            <span class="dz-icon">📂</span>
+            <strong>גררו לכאן קבצים או לחצו לבחירה</strong>
+            <small>תלושי שכר, דפי חשבון, תעודת זהות וכד׳ · PDF / JPG / PNG · עד 10MB לקובץ</small>
+            <input type="file" id="files" name="documents" multiple accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
+          </label>
+          <ul class="file-list" id="fileList"></ul>
+        </div>
+
+        <div class="consent">
+          <input type="checkbox" id="consent" name="consent" required>
+          <label for="consent">אני מאשר/ת שתחזרו אליי בנוגע לפנייה ומסכים/ה לתנאי השימוש ומדיניות הפרטיות.</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="submitBtn" style="width:100%; justify-content:center;">שליחת הפנייה</button>
+        <p class="form-note">הפרטים והמסמכים מועברים באופן מאובטח ומשמשים אך ורק לטיפול בפנייה שלכם.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="f-grid">
+      <div class="f-about">
+        <div class="f-logo">
+          <svg width="34" height="34" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="48" height="48" rx="11" fill="#1c3556"/>
+            <path d="M24 9 L39 20 V21 H35 V37 H13 V21 H9 V20 Z" fill="#c19a3e"/>
+            <rect x="21" y="26" width="6" height="11" fill="#1c3556"/>
+            <rect x="15" y="23" width="5" height="5" fill="#1c3556"/>
+            <rect x="28" y="23" width="5" height="5" fill="#1c3556"/>
+          </svg>
+          <span>מוניטין משכנתאות</span>
+        </div>
+        <p>ייעוץ משכנתא אישי ומקצועי — מלווים אתכם בכל צעד בדרך לבית ולתנאים הטובים ביותר.</p>
+      </div>
+      <div>
+        <h4>ניווט</h4>
+        <a href="index.html">בית</a>
+        <a href="index.html#services">שירותים</a>
+        <a href="index.html#process">איך זה עובד</a>
+        <a href="contact.html">צור קשר</a>
+      </div>
+      <div>
+        <h4>יצירת קשר</h4>
+        <a href="tel:+972500000000" dir="ltr">050-000-0000</a>
+        <a href="mailto:info@monitin.co.il" dir="ltr">info@monitin.co.il</a>
+        <a href="https://wa.me/972500000000" target="_blank" rel="noopener">וואטסאפ</a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      © 2026 מוניטין משכנתאות — מבית טוב. כל הזכויות שמורות.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ===== ניהול רשימת קבצים + גרירה =====
+  const fileInput = document.getElementById('files');
+  const dropzone  = document.getElementById('dropzone');
+  const fileList  = document.getElementById('fileList');
+  const MAX_BYTES = 10 * 1024 * 1024; // 10MB
+  let files = [];
+
+  function fmtSize(b) {
+    if (b < 1024) return b + ' B';
+    if (b < 1048576) return (b / 1024).toFixed(0) + ' KB';
+    return (b / 1048576).toFixed(1) + ' MB';
+  }
+
+  function syncInput() {
+    // מסנכרן את מערך הקבצים חזרה ל-input כדי שיישלח עם הטופס
+    const dt = new DataTransfer();
+    files.forEach(f => dt.items.add(f));
+    fileInput.files = dt.files;
+  }
+
+  function render() {
+    fileList.innerHTML = '';
+    files.forEach((f, i) => {
+      const li = document.createElement('li');
+      const name = document.createElement('span');
+      name.textContent = '📄 ' + f.name + '  ·  ' + fmtSize(f.size);
+      const rm = document.createElement('button');
+      rm.type = 'button';
+      rm.className = 'rm';
+      rm.setAttribute('aria-label', 'הסרת קובץ');
+      rm.textContent = '✕';
+      rm.onclick = () => { files.splice(i, 1); syncInput(); render(); };
+      li.appendChild(name);
+      li.appendChild(rm);
+      fileList.appendChild(li);
+    });
+  }
+
+  function addFiles(list) {
+    for (const f of list) {
+      if (f.size > MAX_BYTES) { alert('הקובץ "' + f.name + '" גדול מ-10MB ולא נוסף.'); continue; }
+      if (!files.some(x => x.name === f.name && x.size === f.size)) files.push(f);
+    }
+    syncInput();
+    render();
+  }
+
+  fileInput.addEventListener('change', e => addFiles(e.target.files));
+
+  ['dragenter', 'dragover'].forEach(ev =>
+    dropzone.addEventListener(ev, e => { e.preventDefault(); dropzone.classList.add('drag'); })
+  );
+  ['dragleave', 'drop'].forEach(ev =>
+    dropzone.addEventListener(ev, e => { e.preventDefault(); dropzone.classList.remove('drag'); })
+  );
+  dropzone.addEventListener('drop', e => { if (e.dataTransfer?.files) addFiles(e.dataTransfer.files); });
+
+  // ===== שליחה =====
+  const form = document.getElementById('leadForm');
+  const btn  = document.getElementById('submitBtn');
+
+  form.addEventListener('submit', async e => {
+    if (!form.checkValidity()) { e.preventDefault(); form.reportValidity(); return; }
+    e.preventDefault();
+    btn.disabled = true;
+    btn.innerHTML = '<span class="spinner"></span> שולח…';
+
+    const endpointConfigured = !form.action.includes('your-form-id');
+
+    if (endpointConfigured) {
+      try {
+        const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
+        if (res.ok) { window.location.href = 'thanks.html'; return; }
+        throw new Error('bad response');
+      } catch (err) {
+        btn.disabled = false;
+        btn.textContent = 'שליחת הפנייה';
+        alert('אירעה תקלה בשליחה. נסו שוב או צרו קשר טלפונית.');
+      }
+    } else {
+      // אין עדיין endpoint אמיתי — מציגים אישור (מצב הדגמה).
+      // כדי להפעיל שליחה אמיתית: עדכנו את action של הטופס לכתובת Formspree/שרת.
+      setTimeout(() => { window.location.href = 'thanks.html'; }, 700);
+    }
+  });
+</script>
+
+</body>
+</html>
